@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 [66292:41296:1130/185243.701:WARNING:chrome_main_delegate.cc(745)] This is Chrome version 128.0.6613.138 (not a warning)
 [66292:37296:1130/185243.770:ERROR:google_update_settings.cc(265)] Failed opening key Software\Chromium to set usagestats; result: 5
 [66292:41296:1130/185243.800:WARNING:account_consistency_mode_manager.cc(77)] Desktop Identity Consistency cannot be enabled as no OAuth client ID and client secret have been configured.
@@ -15032,3 +15033,17 @@ Histogram: Windows.ProcessorVirtualizationFirmwareEnabled recorded 1 samples, me
 1  ... 
 
 
+=======
+[6364:37880:1206/172217.634:WARNING:chrome_main_delegate.cc(745)] This is Chrome version 128.0.6613.138 (not a warning)
+[6364:37880:1206/172218.092:ERROR:os_crypt_win.cc(100)] Failed to decrypt: 该项不适于在指定状态下使用。 (0x8009000B)
+[6364:37880:1206/172218.362:WARNING:account_consistency_mode_manager.cc(77)] Desktop Identity Consistency cannot be enabled as no OAuth client ID and client secret have been configured.
+[6364:10492:1206/172232.742:WARNING:leveldb_database.cc(141)] Unable to open G:\UE5 Git Repos\Game-Jab\GameJam\Saved\webcache_6613\Default\shared_proto_db\metadata: IO error: G:\UE5 Git Repos\Game-Jab\GameJam\Saved\webcache_6613\Default\shared_proto_db\metadata/MANIFEST-000001: Unable to create sequential file (ChromeMethodBFE: 7::NewSequentialFile::1)
+[6364:10492:1206/172233.083:WARNING:leveldb_database.cc(141)] Unable to open G:\UE5 Git Repos\Game-Jab\GameJam\Saved\webcache_6613\Default\shared_proto_db\metadata: IO error: G:\UE5 Git Repos\Game-Jab\GameJam\Saved\webcache_6613\Default\shared_proto_db\metadata/MANIFEST-000001: Unable to create sequential file (ChromeMethodBFE: 7::NewSequentialFile::1)
+[6364:10492:1206/172233.348:WARNING:leveldb_database.cc(141)] Unable to open G:\UE5 Git Repos\Game-Jab\GameJam\Saved\webcache_6613\Default\shared_proto_db\metadata: IO error: G:\UE5 Git Repos\Game-Jab\GameJam\Saved\webcache_6613\Default\shared_proto_db\metadata/MANIFEST-000001: Unable to create sequential file (ChromeMethodBFE: 7::NewSequentialFile::1)
+[6364:10492:1206/172233.447:WARNING:leveldb_database.cc(141)] Unable to open G:\UE5 Git Repos\Game-Jab\GameJam\Saved\webcache_6613\Default\shared_proto_db\metadata: IO error: G:\UE5 Git Repos\Game-Jab\GameJam\Saved\webcache_6613\Default\shared_proto_db\metadata/MANIFEST-000001: Unable to create sequential file (ChromeMethodBFE: 7::NewSequentialFile::1)
+[6364:37880:1206/172233.994:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[6364:37880:1206/172234.087:ERROR:network_service_instance_impl.cc(608)] Network service crashed, restarting service.
+[6364:36216:1206/172235.055:WARNING:value_store_frontend.cc(47)] Reading ahfgeienlihckogmohjhadlkjgocpleb.alarms from  failed: IO error: .../MANIFEST-000001: Unable to create sequential file (ChromeMethodBFE: 7::NewSequentialFile::1)
+[6364:36216:1206/172235.144:WARNING:value_store_frontend.cc(47)] Reading mhjfbmdgcfjbbpaeojofohoefgiehjai.alarms from  failed: IO error: .../MANIFEST-000001: Unable to create sequential file (ChromeMethodBFE: 7::NewSequentialFile::1)
+[6364:37880:1206/172433.688:WARNING:pref_notifier_impl.cc(41)] Pref observer for media_router.cast_allow_all_ips found at shutdown.
+>>>>>>> 9d82c59ca89a23529a715e441ba94f823f778b95
